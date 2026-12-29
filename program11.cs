@@ -1,0 +1,18 @@
+using System;
+
+class Program11
+{
+    static void Main()
+    {
+        Console.Write("Enter a positive integer: ");
+        int num = int.Parse(Console.ReadLine());
+        long factorial = 1;
+
+        for (int i = 1; i <= num; i++)
+        {
+            factorial *= i;
+        }
+
+        Console.WriteLine($"Factorial of {num} is: {factorial}");
+    }
+}
